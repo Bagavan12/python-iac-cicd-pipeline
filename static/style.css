@@ -1,0 +1,39 @@
+/* Global typography, colours and page defaults */
+:root { font-family: system-ui, -apple-system, Segoe UI, sans-serif; color: #202923; background: #faf9f5; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; }
+
+/* Welcome banner and heading styles */
+.hero { background: linear-gradient(125deg, #173d32, #28654b); color: #fff; text-align: center; padding: 86px 20px 94px; }
+.hero-content { max-width: 720px; margin: auto; }
+.eyebrow { font-size: 12px; font-weight: 800; letter-spacing: .19em; color: #e8b76b; }
+h1 { font-size: clamp(42px, 7vw, 70px); margin: 12px 0; letter-spacing: -.04em; }
+.hero p { color: #e4eee6; font-size: 18px; }
+
+/* Menu navigation button */
+.button { display: inline-block; background: #efc278; color: #173d32; text-decoration: none; padding: 13px 22px; border-radius: 30px; margin-top: 20px; font-weight: 750; }
+
+/* Main content container and section introduction */
+.container { max-width: 1050px; padding: 54px 22px 65px; margin: auto; }
+.section-intro { text-align: center; margin-bottom: 50px; }
+.section-intro .eyebrow { color: #ab702d; }
+h2 { font-size: 39px; margin: 8px 0; }
+.section-intro p { color: #66726a; }
+
+/* Menu categories and headings */
+.menu-section { margin-bottom: 43px; }
+h3 { font-size: 25px; border-bottom: 2px solid #e7e6de; padding-bottom: 12px; }
+
+/* Responsive grid that adjusts the number of menu columns */
+.menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(265px, 1fr)); gap: 17px; }
+
+/* Menu cards, item names, prices and descriptions */
+.menu-card { background: white; border: 1px solid #e8e8df; border-radius: 12px; padding: 22px; box-shadow: 0 4px 16px rgba(25,50,35,.035); }
+.card-top { display: flex; justify-content: space-between; gap: 14px; align-items: start; }
+h4 { font-size: 17px; margin: 0; }
+.price { white-space: nowrap; color: #176746; font-weight: 800; }
+.menu-card p { color: #68736b; font-size: 14px; line-height: 1.6; margin: 10px 0 0; }
+
+/* Footer styling */
+footer { background: #173d32; color: #dce8df; text-align: center; padding: 24px; font-size: 13px; }
